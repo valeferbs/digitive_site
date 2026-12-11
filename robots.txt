@@ -1,4 +1,5 @@
 User-agent: *
-Disallow: /admin/
 Allow: /
+Disallow: /blog/post-template.html
+
 Sitemap: https://www.digitive.it/sitemap.xml
