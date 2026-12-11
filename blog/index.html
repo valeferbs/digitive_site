@@ -26,6 +26,7 @@
   <link rel="preload" href="/fonts/roboto-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/roboto-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/elevate.css">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -38,7 +39,9 @@
       <a class="brand" href="/" aria-label="Digitive, home">
         <img src="/img/digitive_logo.svg" alt="Digitive" class="logo" width="280" height="90" fetchpriority="high">
       </a>
-      <button class="hamburger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="mainMenu" data-menu-toggle>☰</button>
+      <button class="hamburger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="mainMenu" data-menu-toggle>
+        <svg class="hamburger-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
       <ul class="menu" id="mainMenu">
         <li><a href="/offerte.html">Offerte</a></li>
         <li><a href="/projects.html">Progetti</a></li>
@@ -49,7 +52,7 @@
   </header>
 
   <main id="main">
-    <section class="page-hero">
+    <section class="page-hero band-deep">
       <div class="container">
         <h1>Blog</h1>
         <p>Articoli su intelligenza artificiale, comunicazione e strumenti digitali per PMI.</p>
@@ -96,7 +99,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <img src="/img/digitive_logo.svg" alt="Digitive" class="logo" width="280" height="90" loading="lazy">
-          <p>Check-up digitali, siti veloci e cura digitale per PMI e professionisti.</p>
+          <p>Consulenza boutique per PMI, professionisti e attività locali: presenza digitale, prodotti e micro-automazioni AI.</p>
         </div>
         <nav class="footer-links" aria-label="Link del sito">
           <a href="/offerte.html">Offerte e prezzi</a>
@@ -111,7 +114,7 @@
           <button type="button" class="link-button" data-cookie-prefs>Preferenze cookie</button>
         </div>
       </div>
-      <p class="footer-legal">© <span data-year>2026</span> Valentina Ferrari — Digitive · P.IVA 04318100981 · Italia · <a href="mailto:info@digitive.it">info@digitive.it</a></p>
+      <p class="footer-legal">© <span data-year>2026</span> Digitive · P.IVA 04318100981 · Italia · <a href="mailto:info@digitive.it">info@digitive.it</a></p>
     </div>
   </footer>
   <script src="/js/consent.js"></script>
