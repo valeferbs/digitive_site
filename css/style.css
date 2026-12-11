@@ -2039,3 +2039,12 @@ a.curated-card{display:block;color:inherit;text-decoration:none}
 .proj a{color:#6b5a00;text-decoration:underline}
 .offers-note a,.breadcrumb a,.form-check a,.contact-aside a,.cookie-banner a{color:#6b5a00}
 .blog-preview-link{color:#6b5a00}
+
+/* Animazioni d'ingresso (js/site.js) e vitalità delle card */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.reveal--in{opacity:1;transform:none}
+.curated-card-image{overflow:hidden}
+.curated-card-image img{width:100%;height:auto;aspect-ratio:5/3;object-fit:cover;transition:transform .6s ease}
+a.curated-card:hover .curated-card-image img,a.curated-card:focus .curated-card-image img{transform:scale(1.06)}
+.policy-updated{color:var(--dg-muted);font-style:italic}
+.footer-legal a{color:var(--dg-ink)}

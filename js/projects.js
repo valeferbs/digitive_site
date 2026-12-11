@@ -4,8 +4,8 @@
   var data = {
     business: { title: 'Business Advising', image: '/static/img/projects/adv-1200.webp', content: 'Dalla validazione dell\'idea al go-to-market. Lavoriamo su posizionamento, proposta di valore, pricing e priorità operative, con deliverable concreti e metriche concordate. Ideale per PMI e professionisti che vogliono accelerare senza dispersioni.' },
     leadership: { title: 'Project Leadership', image: '/static/img/projects/lead-1200.webp', content: 'Guidiamo roadmap e sprint, coordiniamo team e stakeholder, riduciamo i rischi e teniamo sotto controllo tempi e budget. Trasparenti su tempi, costi e compromessi necessari.' },
-    hostguard: { title: 'HostGuard', image: '/static/img/projects/hg-1200.webp', content: 'Soluzione focalizzata sulla reputazione degli ospiti nel mondo hospitality. Processo di verifica snello, interfaccia essenziale e privacy al centro.' },
-    casaargento: { title: 'Property Management', image: '/static/img/projects/lago-800.webp', content: 'Gestione e marketing di strutture ricettive sul Lago di Garda: ottimizzazione degli annunci, prezzi, comunicazione e operations.' }
+    hostguard: { title: 'HostGuard', image: '/static/img/projects/hg-1200.webp', content: 'Prodotto digitale SaaS seguito dall\'idea al lancio: definizione del prodotto, sviluppo web, automazioni e go-to-market. Focalizzato sulla reputazione degli ospiti nell\'hospitality, con privacy al centro. Lo stesso approccio che portiamo nei progetti per i clienti.' },
+    casaargento: { title: 'Property Management', image: '/static/img/projects/lago-800.webp', content: 'Operations e marketing digitale di strutture ricettive sul Lago di Garda: sito web, prenotazioni dirette, annunci online, campagne e comunicazione con gli ospiti. Un banco di prova quotidiano per i servizi web e di cura digitale che offriamo.' }
   };
   var modal = document.getElementById('projectModal');
   if (!modal) return;
