@@ -36,7 +36,7 @@
   <header class="nav-wrap">
     <nav class="container nav" aria-label="Navigazione principale">
       <a class="brand" href="/" aria-label="Digitive, home">
-        <img src="/img/digitive_logo.svg" alt="Digitive" class="logo" width="280" height="90">
+        <img src="/img/digitive_logo.svg" alt="Digitive" class="logo" width="280" height="90" fetchpriority="high">
       </a>
       <button class="hamburger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="mainMenu" data-menu-toggle>☰</button>
       <ul class="menu" id="mainMenu">
@@ -58,37 +58,37 @@
 
     <section class="projects-list">
       <div class="container grid-2">
-        <article class="proj" data-project="business" data-animation="suitcase">
+        <div class="proj" data-project="business" data-animation="suitcase">
           <div class="lottie-container" data-lottie="/static/lottie/suitcase.json" aria-hidden="true"></div>
           <div>
             <h2 class="proj-title">Business Advising</h2>
             <p>Analisi, focus, pricing, canali. Portiamo chiarezza e priorità operative per sbloccare risultati.</p>
           </div>
-        </article>
+        </div>
   
-        <article class="proj" data-project="leadership" data-animation="assign">
+        <div class="proj" data-project="leadership" data-animation="assign">
           <div class="lottie-container" data-lottie="/static/lottie/assign.json" aria-hidden="true"></div>
           <div>
             <h2 class="proj-title">Project Leadership</h2>
-            <p>Roadmap, sprint, stakeholder management e consegne in orario senza drammi.</p>
+            <p>Roadmap, sprint, stakeholder management e consegne nei tempi concordati.</p>
           </div>
-        </article>
+        </div>
   
-        <article class="proj" data-project="hostguard" data-animation="review">
+        <div class="proj" data-project="hostguard" data-animation="review">
           <div class="lottie-container" data-lottie="/static/lottie/review.json" aria-hidden="true"></div>
           <div>
             <h2 class="proj-title">HostGuard</h2>
             <p>Piattaforma riservata per la reputazione degli ospiti. <a href="https://www.hostguard.it" target="_blank" rel="noopener">Scopri di più</a></p>
           </div>
-        </article>
+        </div>
   
-        <article class="proj" data-project="casaargento" data-animation="home">
+        <div class="proj" data-project="casaargento" data-animation="home">
           <div class="lottie-container" data-lottie="/static/lottie/home.json" aria-hidden="true"></div>
           <div>
             <h2 class="proj-title">Property Management</h2>
-            <p>Gestione e marketing di strutture ricettive sul Lago di Garda, con risultati misurabili.</p>
+            <p>Gestione e marketing di strutture ricettive sul Lago di Garda.</p>
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
@@ -193,7 +193,6 @@
   </footer>
   <script src="/js/consent.js"></script>
   <script src="/js/site.js" defer></script>
-  <script src="/js/vendor/lottie_light.min.js" defer></script>
   <script src="/js/lottie-cards.js" defer></script>
   <script src="/js/projects.js" defer></script>
 </body>
