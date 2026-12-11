@@ -19,7 +19,7 @@
     'sito-rapido': 'Sito Rapido',
     'cura-base': 'Cura Digitale Base',
     'cura-plus': 'Cura Digitale Plus',
-    'richieste-in-ordine': 'Richieste in Ordine',
+    'richieste-in-ordine': 'Richieste in Ordine (In arrivo — info)',
     'appuntamenti': 'Appuntamenti senza telefonate',
     'altro': 'Altro / non so ancora'
   };
