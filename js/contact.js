@@ -14,16 +14,24 @@
   var TO = 'info@digitive.it';
   var status = document.getElementById('formStatus');
   var labels = {
-    'checkup-basic': 'Check-up Basic', 'checkup-express': 'Check-up Digitale Express',
-    'sito-rapido': 'Sito Rapido ad Alta Conversione', 'cura-base': 'Cura Digitale Base',
-    'cura-plus': 'Cura Digitale Plus', 'altro': 'Altro / non so ancora'
+    'checkup-basic': 'Check-up Digitale Basic',
+    'checkup-express': 'Check-up Digitale Express',
+    'sito-rapido': 'Sito Rapido',
+    'cura-base': 'Cura Digitale Base',
+    'cura-plus': 'Cura Digitale Plus',
+    'richieste-in-ordine': 'Richieste in Ordine',
+    'appuntamenti': 'Appuntamenti senza telefonate',
+    'altro': 'Altro / non so ancora'
   };
 
-  // Precompila il servizio da ?servizio=...
   try {
     var q = new URLSearchParams(location.search);
     var s = q.get('servizio');
-    if (s && labels[s]) form.elements.servizio.value = s;
+    if (s && labels[s]) {
+      form.elements.servizio.value = s;
+      var preset = document.getElementById('servicePreset');
+      if (preset) preset.textContent = 'Servizio preselezionato: ' + labels[s] + '. Puoi cambiarlo dal menu.';
+    }
     var o = q.get('oggetto');
     if (o && !form.elements.messaggio.value) form.elements.messaggio.value = 'Vorrei informazioni su: ' + o.slice(0, 80) + '\n\n';
   } catch (e) {}
@@ -35,7 +43,7 @@
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (form.elements.website && form.elements.website.value) return; // honeypot anti-spam
+    if (form.elements.website && form.elements.website.value) return;
     if (!form.checkValidity()) { form.reportValidity(); say('Controlla i campi evidenziati.', false); return; }
     var f = form.elements;
     var servizio = labels[f.servizio.value] || f.servizio.value;

@@ -6,14 +6,17 @@
 
 :root{
   --dg-primary:#C5A90F;  /* oro Digitive */
-  --dg-primary-dark:#A08A0C;  /* oro Digitive più scuro per focus */
-  --dg-ink:#000000;      /* testo principale (nero) */
-  --dg-muted:#5f5f5f;    /* testo secondario (grigio, contrasto AA) */
-  --dg-bg:#F7F7F7;       /* sfondo chiaro */
-  --dg-card:#FFFFFF;     /* pannelli/box */
-  --radius:14px;
-  --focus-outline:2px solid var(--dg-primary);
-  --focus-offset:2px;
+  --dg-primary-dark:#7A6408;  /* oro scuro, testo su fondi chiari */
+  --dg-ink:#1c1915;      /* inchiostro caldo */
+  --dg-muted:#5c564c;    /* testo secondario, contrasto AA su crema */
+  --dg-bg:#f6f1e6;       /* crema editoriale */
+  --dg-card:#FFFFFF;
+  --dg-deep:#1c1915;
+  --dg-sand:#efe4cf;
+  --dg-line:rgba(28,25,21,.1);
+  --radius:18px;
+  --focus-outline:2px solid #8A7208;
+  --focus-offset:3px;
 }
 
 *{box-sizing:border-box}
@@ -152,8 +155,8 @@ img{max-width:100%;display:block}
 /* Card animations */
 .card{
   transition:all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  transform:translateY(20px);
-  opacity:0;
+  transform:none;
+  opacity:1;
 }
 
 .card-fade-in{
