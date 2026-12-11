@@ -33,7 +33,7 @@ sitemap.xml, robots.txt
   Blog: `/static/img/NOME-480.webp` e `NOME-960.webp` con `srcset`.
 - Immagini Open Graph: 1200×630 JPG; per forzare l'aggiornamento sui social cambiare nome al file.
 - Aggiornare `sitemap.xml` (`<lastmod>`) quando si aggiunge o modifica una pagina.
-- I testi tra `[DA CONFERMARE: …]` sono segnaposto e vanno sostituiti prima della pubblicazione.
+- Nessun indirizzo civico sul sito: identità = Valentina Ferrari — Digitive, P.IVA 04318100981, Italia, info@digitive.it.
 
 ## Sviluppo locale
 
